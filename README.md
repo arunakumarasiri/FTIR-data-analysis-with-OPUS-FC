@@ -85,7 +85,7 @@ Because the absorbance is normalized to its maximum value, the resulting spectru
 This data-processing work supports research involving quantitative vibrational spectroscopy and nonlinear optical analysis. The associated publication describes a more advanced model that combines Faddeeva line-shape fitting with Fresnel reflection calculations to reconstruct the wavelength-dependent complex refractive index of cyanophenol from ATR-IR absorbance data.
 
 **Associated publication:**  
-A. Kumarasiri, P. Yang, and D. K. Hore, â€œSecond-Order Nonlinear Optics as an Orientation-Independent Probe of Molecular Environments at Interfaces,â€ *The Journal of Physical Chemistry Letters* **14**, 4449â€“4453 (2023). [https://doi.org/10.1021/acs.jpclett.3c00771](https://doi.org/10.1021/acs.jpclett.3c00771)
+A. Kumarasiri, P. Yang, and D. K. Hore, Second-Order Nonlinear Optics as an Orientation-Independent Probe of Molecular Environments at Interfaces, *The Journal of Physical Chemistry Letters* **14**, 4449â€“4453 (2023). [https://doi.org/10.1021/acs.jpclett.3c00771](https://doi.org/10.1021/acs.jpclett.3c00771)
 
 ## Author
 
